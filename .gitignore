@@ -1,0 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Python virtual environments
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+
+# dotenv
+.env
+
+# Data files (ignore large datasets by default)
+input/IMDB Dataset.csv
+# If you want to include datasets in the repository, remove the above line or configure Git LFS instead.
+
+# VS Code settings
+.vscode/

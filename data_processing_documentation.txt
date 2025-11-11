@@ -1,0 +1,50 @@
+Data Processing Documentation for IMDB Sentiment Analysis
+
+1. Data Split
+- The dataset consists of 50,000 IMDB movie reviews
+- The data is split into training and testing sets
+- The split ratio is 80% for training and 20% for testing
+- The split is performed using sklearn's train_test_split function
+- Stratified sampling is used to maintain the same class distribution in both sets
+
+2. Data Balancing
+- The original dataset is already balanced
+- Equal number of positive and negative reviews (25,000 each)
+- No additional balancing techniques were applied as the dataset is naturally balanced
+
+3. Data Transformations
+The following text preprocessing steps are applied to each review:
+
+a) Denoising:
+- HTML tag removal using BeautifulSoup
+- Removal of text between square brackets
+- Conversion to lowercase
+
+b) Text Cleaning:
+- Removal of special characters
+- Removal of digits
+- Application of Porter stemming algorithm
+- Stopword removal using NLTK's English stopwords list
+
+4. Feature Engineering
+- No traditional feature engineering was performed
+- The model uses raw text as input
+- Token counting is implemented to track API usage and costs
+- Text length analysis is performed to understand review length distribution
+
+5. Prompts
+The following prompt structure is used for sentiment analysis:
+
+System Prompt:
+"Act as a sentiment analysis expert. Your task is to analyze movie reviews and classify them as positive or negative. You should be objective and focus on the sentiment expressed in the text."
+
+User Prompt Template:
+"Analyze the following movie review and classify it as either 'positive' or 'negative'. Only respond with one word: 'positive' or 'negative'.
+
+Review: [preprocessed review text]"
+
+Additional Notes:
+- Token counting and cost estimation functions are implemented to track API usage
+- The preprocessing pipeline is designed to maintain the semantic meaning while reducing noise
+- The system uses GPT-3.5-turbo model for sentiment classification
+- All preprocessing steps are applied consistently to both training and testing data 

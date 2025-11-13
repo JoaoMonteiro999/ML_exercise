@@ -1,20 +1,3 @@
 # ML_exercise
 
-This repository contains exercises for IMDB sentiment analysis. Notebooks and scripts are included under `ex1/`, `ex2/`, and `test/`.
-
-How to push this project to GitHub
-
-1. Create a repository on GitHub (do not initialize with a README if you plan to push an existing repo).
-2. Choose HTTPS or SSH to push. Examples:
-
-   # HTTPS
-   git remote add origin https://github.com/<username>/<repo>.git
-   git branch -M main
-   git push -u origin main
-
-   # SSH
-   git remote add origin git@github.com:<username>/<repo>.git
-   git branch -M main
-   git push -u origin main
-
-If your data files are large (>100 MB), use Git LFS or host the dataset elsewhere and keep only processing code here.
+`ML_exercise` brings together a collection of IMDB movie review sentiment analysis experiments, showcasing different modeling strategies, evaluation routines, and prompt-engineering workflows. The `input/IMDB Dataset.csv` file supplies the raw corpus, while exploratory notebooks inside `ex1/` demonstrate end-to-end preprocessing with traditional machine learning baselines and transformer-based pipelines. The `ex2/` notebook extends the exploration to OpenAI-powered inference, contrasting large language model prompting with supervised classifiers. Supporting scripts and testing artefacts under `test/` capture lightweight automation used to sanity check data handling, experiment reproducibility, and result reporting. Taken together, the repository provides a compact portfolio piece that highlights practical experience with text cleaning, feature engineering, modern NLP libraries, and comparative analysis of classical and generative AI approaches to sentiment classification.
